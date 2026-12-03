@@ -13,6 +13,7 @@
 ![Tailwind](https://img.shields.io/badge/Tailwind-4-38bdf8?logo=tailwindcss&logoColor=white)
 ![Mercado Pago](https://img.shields.io/badge/Mercado%20Pago-Checkout%20Pro-00b1ea)
 ![Estado](https://img.shields.io/badge/estado-propuesta-5ab4e5)
+[![CI](https://github.com/octi35/belgrano-estadio-3d/actions/workflows/ci.yml/badge.svg)](https://github.com/octi35/belgrano-estadio-3d/actions/workflows/ci.yml)
 
 [Qué resuelve](#qué-resuelve) · [Recorrido](#recorrido-del-usuario) · [Funciones](#funciones) · [Cómo correrlo](#cómo-correrlo) · [Arquitectura](#arquitectura) · [Documentación](#documentación) · [Hoja de ruta](#hoja-de-ruta)
 
