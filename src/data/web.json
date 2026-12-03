@@ -1,0 +1,1778 @@
+{
+ "updated": "2026-11-25",
+ "masculino": [
+  {
+   "slug": "thiago-cardozo",
+   "n": "25",
+   "name": "Thiago",
+   "last": "Cardozo",
+   "pos": "Arqueros",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2025/07/sonrie-4-TORSO.png",
+   "pj": "39",
+   "as": "0",
+   "g": "0",
+   "born": "31/07/1996",
+   "h": "1.82",
+   "nat": "Uruguayo",
+   "from": "Unión (SF)"
+  },
+  {
+   "slug": "matias-daniele",
+   "n": "28",
+   "name": "Matías",
+   "last": "Daniele",
+   "pos": "Arqueros",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/08/arquero-3-sonrie-torso.png",
+   "pj": "0",
+   "as": "0",
+   "g": "0",
+   "born": "02/01/2004",
+   "h": "1,96",
+   "nat": "Argentina",
+   "from": "Divisiones Juveniles"
+  },
+  {
+   "slug": "manuel-vicentini",
+   "n": "23",
+   "name": "Manuel",
+   "last": "Vicentini",
+   "pos": "Arqueros",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2025/02/sonrie-7-torso.png",
+   "pj": "17",
+   "as": "0",
+   "g": "0",
+   "born": "29/08/1990",
+   "h": "1,87",
+   "nat": "Argentina",
+   "from": "Más arqueros"
+  },
+  {
+   "slug": "lisandro-lopez",
+   "n": "17",
+   "name": "Lisandro",
+   "last": "López",
+   "pos": "Defensores",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2025/07/licha-sonrie-torso.png",
+   "pj": "35",
+   "as": "0",
+   "g": "2",
+   "born": "01/09/1989",
+   "h": "1.87",
+   "nat": "Argentino",
+   "from": "Olimpia (Par)"
+  },
+  {
+   "slug": "alcides-benitez",
+   "n": "26",
+   "name": "Alcides",
+   "last": "Benítez",
+   "pos": "Defensores",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/02/26-Alcides-Benitez-torso.png",
+   "pj": "17",
+   "as": "0",
+   "g": "0",
+   "born": "28/06/2002",
+   "h": "1,68",
+   "from": "Guaraní (PAR)"
+  },
+  {
+   "slug": "leonardo-morales",
+   "n": "14",
+   "name": "Leonardo",
+   "last": "Morales",
+   "pos": "Defensores",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2025/07/sonrie-5-TORSO-1.png",
+   "pj": "44",
+   "as": "0",
+   "g": "1",
+   "born": "11/04/1991",
+   "h": "1.80",
+   "nat": "Argentino",
+   "from": "Gimnasia (LP)"
+  },
+  {
+   "slug": "adrian-sporle",
+   "n": "3",
+   "name": "Adrián",
+   "last": "Spörle",
+   "pos": "Defensores",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2025/07/sonrie-1-TORSO.png",
+   "pj": "25",
+   "as": "2",
+   "g": "0",
+   "born": "13/07/1995",
+   "h": "1.82",
+   "nat": "Argentino",
+   "from": "Independiente"
+  },
+  {
+   "slug": "federico-ricca",
+   "n": "16",
+   "name": "Federico",
+   "last": "Ricca",
+   "pos": "Defensores",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2025/07/sonrie-16-torso-.png",
+   "pj": "20",
+   "as": "0",
+   "g": "0",
+   "born": "01/12/1994",
+   "h": "1.79",
+   "nat": "Uruguayo",
+   "from": "OH Leuven (Bel)"
+  },
+  {
+   "slug": "lucas-zelarayan",
+   "n": "10",
+   "name": "Lucas",
+   "last": "Zelarayán",
+   "pos": "Mediocampistas",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2025/01/chino-torso-1.png",
+   "pj": "133",
+   "as": "10",
+   "g": "19",
+   "born": "20/06/1992",
+   "h": "1,75",
+   "nat": "Argentina - Armenia",
+   "from": "Al Fateh (Arabia Saudita)"
+  },
+  {
+   "slug": "franco-vazquez",
+   "n": "20",
+   "name": "Franco",
+   "last": "Vázquez",
+   "pos": "Mediocampistas",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/02/20-Franco-Vazquez-torso.png",
+   "pj": "122",
+   "as": "6",
+   "g": "17",
+   "born": "22/02/1989",
+   "h": "1,87",
+   "nat": "Argentino",
+   "from": "Cremonese (ITA)"
+  },
+  {
+   "slug": "emiliano-rigoni",
+   "n": "24",
+   "name": "Emiliano",
+   "last": "Rigoni",
+   "pos": "Mediocampistas",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/02/24-Emiliano-Rigoni-torso.png",
+   "pj": "100",
+   "as": "9",
+   "g": "12",
+   "born": "04/02/1993",
+   "h": "1,82",
+   "nat": "Argentino",
+   "from": "São Paulo (BRA)"
+  },
+  {
+   "slug": "adrian-sanchez",
+   "n": "21",
+   "name": "Adrián",
+   "last": "Sánchez",
+   "pos": "Mediocampistas",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/02/21-Adrian-Sanchez-torso.png",
+   "pj": "19",
+   "as": "1",
+   "g": "1",
+   "born": "14/05/1999",
+   "h": "1,77",
+   "nat": "Argentino",
+   "from": "Atlético Tucumán"
+  },
+  {
+   "slug": "santiago-longo",
+   "n": "5",
+   "name": "Santiago",
+   "last": "Longo",
+   "pos": "Mediocampistas",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2025/02/sonrie-13-torso.png",
+   "pj": "181",
+   "as": "4",
+   "g": "3",
+   "born": "12/04/1998",
+   "h": "1,77",
+   "nat": "Argentina",
+   "from": "São Paulo (Brasil)"
+  },
+  {
+   "slug": "ramiro-hernandes",
+   "n": "51",
+   "name": "Ramiro",
+   "last": "Hernandes",
+   "pos": "Mediocampistas",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/08/sonrie-30-CARA-.png",
+   "pj": "36",
+   "as": "1",
+   "g": "3",
+   "born": "12/11/2004",
+   "h": "1,69",
+   "nat": "Argentina",
+   "from": "Divisiones Juveniles"
+  },
+  {
+   "slug": "gonzalo-zelarayan",
+   "n": "20",
+   "name": "Gonzalo",
+   "last": "Zelarayán",
+   "pos": "Mediocampistas",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2025/02/sonrie-23-torso.png",
+   "pj": "9",
+   "as": "1",
+   "g": "0",
+   "born": "28/04/2004",
+   "h": "1,79",
+   "nat": "Argentina",
+   "from": "Divisiones Juveniles"
+  },
+  {
+   "slug": "francisco-gonzalez-metilli",
+   "n": "24",
+   "name": "Francisco",
+   "last": "G. Metilli",
+   "pos": "Mediocampistas",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/07/sonrie-10-torso.png",
+   "pj": "101",
+   "as": "7",
+   "g": "6",
+   "born": "29/03/1997",
+   "h": "1,77",
+   "nat": "Argentina",
+   "from": "Argentinos Juniors"
+  },
+  {
+   "slug": "nicolas-fernandez",
+   "n": "22",
+   "name": "Nicolás",
+   "last": "Fernández",
+   "pos": "Delanteros",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/08/sonrie-31-TORSO.png",
+   "pj": "78",
+   "as": "8",
+   "g": "22",
+   "born": "08/02/1996",
+   "h": "1,67",
+   "nat": "Argentina",
+   "from": "Defensa y Justicia"
+  },
+  {
+   "slug": "lucas-passerini",
+   "n": "9",
+   "name": "Lucas",
+   "last": "Passerini",
+   "pos": "Delanteros",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/06/sonrie-6-TORSO.png",
+   "pj": "79",
+   "as": "8",
+   "g": "21",
+   "born": "16/07/1994",
+   "h": "1,91",
+   "nat": "Argentina",
+   "from": "Union La Calera (Chile)"
+  }
+ ],
+ "femenino": [
+  {
+   "slug": "agustina-sanchez",
+   "n": "99",
+   "name": "Agustina",
+   "last": "Sánchez",
+   "pos": "Arqueras",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2025/02/99.-Agustina-Sanchez.png",
+   "born": "11/09/1999",
+   "nat": "Uruguay",
+   "from": "platennse"
+  },
+  {
+   "slug": "brisa-rio",
+   "n": "12",
+   "name": "Brisa",
+   "last": "Río",
+   "pos": "Arqueras",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2025/02/12.-Brisa-Rio.png",
+   "born": "25/02/2025",
+   "nat": "Argentina",
+   "from": "Rosario Central"
+  },
+  {
+   "slug": "sofia-salas",
+   "n": "21",
+   "name": "Sofía",
+   "last": "Salas",
+   "pos": "Defensoras",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/08/21.-Sofia-Salas.png",
+   "born": "17/01/2001",
+   "nat": "Argentina",
+   "from": "Belgrano LCF"
+  },
+  {
+   "slug": "luisana-araya",
+   "n": "16",
+   "name": "Luisana",
+   "last": "Araya",
+   "pos": "Defensoras",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/08/16-Luisana-Araya-2.png",
+   "born": "04/06/2007",
+   "nat": "Argentina",
+   "from": "Más defensoras"
+  },
+  {
+   "slug": "nicolle-amaya",
+   "n": "25",
+   "name": "Nicolle",
+   "last": "Amaya",
+   "pos": "Defensoras",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/03/25.-Nicole-Amaya-1.png",
+   "born": "16/02/2003",
+   "nat": "El Salvador",
+   "from": "Más defensoras"
+  },
+  {
+   "slug": "sofia-sarubba",
+   "n": "24",
+   "name": "Sofía",
+   "last": "Sarubba",
+   "pos": "Defensoras",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/03/24.-Sofia-Sarubba.png",
+   "born": "04/08/2003",
+   "from": "Platense"
+  },
+  {
+   "slug": "victoria-arrietto",
+   "n": "5",
+   "name": "Victoria",
+   "last": "Arrietto",
+   "pos": "Mediocampista",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/08/5.-Victoria-Arrietto.png",
+   "born": "26/10/2000",
+   "nat": "Argentina",
+   "from": "Belgrano LCF"
+  },
+  {
+   "slug": "dalma-mancilla",
+   "n": "22",
+   "name": "Dalma",
+   "last": "Mancilla",
+   "pos": "Mediocampista",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/08/22.-Dalma-Mancilla-2.png",
+   "born": "22/07/1997",
+   "nat": "Argentina",
+   "from": "Rosario Central"
+  },
+  {
+   "slug": "betina-soriano",
+   "n": "30",
+   "name": "Betina",
+   "last": "Soriano",
+   "pos": "Mediocampista",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/08/30.-Betina-Soriano.png",
+   "born": "01/03/1994",
+   "nat": "Argentina",
+   "from": "Talleres"
+  },
+  {
+   "slug": "arianna-reche",
+   "n": "11",
+   "name": "Arianna",
+   "last": "Reche",
+   "pos": "Mediocampista",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/08/11.-Arianna-Reche.png",
+   "born": "16/07/1996",
+   "nat": "Argentina",
+   "from": "Belgrano LCF"
+  },
+  {
+   "slug": "milagros-vargas",
+   "n": "33",
+   "name": "Milagros",
+   "last": "Vargas",
+   "pos": "Mediocampista",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/08/33.-Milagros-Vargas.png",
+   "born": "06/07/2000",
+   "nat": "Argentina",
+   "from": "San Lorenzo"
+  },
+  {
+   "slug": "catalina-roggerone",
+   "n": "14",
+   "name": "Catalina",
+   "last": "Roggerone",
+   "pos": "Mediocampista",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/03/14.Catalina-Roggerone.png",
+   "born": "03/04/2003",
+   "nat": "Argentina",
+   "from": "Más mediocampistas"
+  },
+  {
+   "slug": "mayra-acevedo",
+   "n": "9",
+   "name": "Mayra",
+   "last": "Acevedo",
+   "pos": "Delanteras",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/08/9.-Mayra-Acevedo.png",
+   "nat": "Argentina",
+   "from": "27/9/1993"
+  },
+  {
+   "slug": "alaides-paz",
+   "n": "13",
+   "name": "Alaides",
+   "last": "Paz",
+   "pos": "Delanteras",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/08/13.-Alaides-Paz.png",
+   "born": "27/05/1996",
+   "nat": "Uruguay",
+   "from": "Racing de Córdoba"
+  },
+  {
+   "slug": "micaela-bulacio",
+   "n": "32",
+   "name": "Micaela",
+   "last": "Bulacio",
+   "pos": "Delanteras",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/08/32.-Micaela-Bulacio.png",
+   "born": "18/10/2006",
+   "nat": "Argentina",
+   "from": "Belgrano LCF"
+  },
+  {
+   "slug": "lourdes-rodriguez",
+   "n": "23",
+   "name": "Lourdes",
+   "last": "Rodríguez",
+   "pos": "Delanteras",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2024/08/23.-Lourdes-Rodriguez.png",
+   "born": "04/04/1998",
+   "from": "Minas de Brasilia"
+  },
+  {
+   "slug": "kit-loferski",
+   "n": "19",
+   "name": "Kit",
+   "last": "Loferski",
+   "pos": "Delanteras",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/03/19.-Kit-Loferski.png",
+   "born": "01/10/1997",
+   "nat": "Estados Unidos",
+   "from": "Apollon de Chipre"
+  },
+  {
+   "slug": "florencia-ceballos",
+   "n": "18",
+   "name": "Florencia",
+   "last": "Ceballos",
+   "pos": "Delanteras",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/03/18.-Flor-Ceballos.png",
+   "born": "10/10/2000",
+   "nat": "Argentina",
+   "from": "San Luis FC"
+  }
+ ],
+ "fixture": [
+  {
+   "league": "Copa Argentina",
+   "rows": [
+    {
+     "date": "Vie 27/03/2026",
+     "time": "22:15hs",
+     "where": "Local",
+     "rival": "Atl. Rafaela",
+     "res": "3:0",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/10233.png?lm=1412763291"
+    },
+    {
+     "date": "Sáb 30/05/2026",
+     "time": "15:30hs",
+     "where": "Visitante",
+     "rival": "Gimnasia de Jujuy",
+     "res": "2:2",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/10885.png?lm=1747753790"
+    },
+    {
+     "date": "Mie 19/08/2026",
+     "time": "19:15hs",
+     "where": "Visitante",
+     "rival": "Racing",
+     "res": "0:1",
+     "logo": "https://belgrano.com.ar/wp-content/uploads/2026/07/descarga-9.png"
+    }
+   ]
+  },
+  {
+   "league": "Torneo Clausura",
+   "rows": [
+    {
+     "date": "jue 23/07/2026",
+     "time": "19:30hs",
+     "where": "Local",
+     "rival": "Rosario Central",
+     "res": "2:1",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/1418.png?lm=1766684136"
+    },
+    {
+     "date": "mié 05/08/2026",
+     "time": "21:15hs",
+     "where": "Visitante",
+     "rival": "Tigre",
+     "res": "0:0",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/11831.png?lm=1604443014"
+    },
+    {
+     "date": "sab 01/08/2026",
+     "time": "18:00hs",
+     "where": "Local",
+     "rival": "Argentinos Jrs.",
+     "res": "0:1",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/1030.png?lm=1775768810"
+    },
+    {
+     "date": "lun 10/08/2026",
+     "time": "16:00hs",
+     "where": "Visitante",
+     "rival": "Banfield",
+     "res": "0:2",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/830.png?lm=1775767929"
+    },
+    {
+     "date": "sab 15/08/2026",
+     "time": "19:00hs",
+     "where": "Local",
+     "rival": "Ind. Rivadavia",
+     "res": "2:0",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/12179.png?lm=1775768002"
+    },
+    {
+     "date": "dom 23/08/2026",
+     "time": "17:00hs",
+     "where": "Local",
+     "rival": "Def. y Justicia",
+     "res": "1:2",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/2402.png?lm=1642110776"
+    },
+    {
+     "date": "sab 29/08/2026",
+     "time": "21:30hs",
+     "where": "Visitante",
+     "rival": "Atl. Tucumán",
+     "res": "0:0",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/14554.png?lm=1775768557"
+    },
+    {
+     "date": "vie 04/09/2026",
+     "time": "19:00hs",
+     "where": "Local",
+     "rival": "Huracán",
+     "res": "1:1",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/2063.png?lm=1462377063"
+    },
+    {
+     "date": "dom 13/09/2026",
+     "time": "14:45hs",
+     "where": "Visitante",
+     "rival": "Sarmiento",
+     "res": "-:-",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/12454.png?lm=1573855879"
+    },
+    {
+     "date": "dom 20/09/2026",
+     "time": "19:15hs",
+     "where": "Local",
+     "rival": "Estudiantes RC",
+     "res": "-:-",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/14602.png?lm=1512253715"
+    },
+    {
+     "date": "dom 04/10/2026",
+     "time": "17:00hs",
+     "where": "Visitante",
+     "rival": "Talleres",
+     "res": "-:-",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/3938.png?lm=1769102490"
+    },
+    {
+     "date": "a definir",
+     "time": "16:00hs",
+     "where": "Visitante",
+     "rival": "Racing",
+     "res": "-:-",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/1444.png?lm=1412762689"
+    },
+    {
+     "date": "a definir",
+     "time": "16:00hs",
+     "where": "Local",
+     "rival": "River Plate",
+     "res": "-:-",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/209.png?lm=1645539487"
+    },
+    {
+     "date": "a definir",
+     "time": "17:00hs",
+     "where": "Visitante",
+     "rival": "Aldosivi",
+     "res": "-:-",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/12301.png?lm=1597769616"
+    },
+    {
+     "date": "a definir",
+     "time": "17:00hs",
+     "where": "Local",
+     "rival": "Barracas",
+     "res": "-:-",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/25184.png?lm=1454105440"
+    },
+    {
+     "date": "a definir",
+     "time": "17:00hs",
+     "where": "Visitante",
+     "rival": "Gimnasia",
+     "res": "-:-",
+     "logo": "https://tmssl.akamaized.net//images/wappen/big/1106.png?lm=1412763250"
+    }
+   ]
+  },
+  {
+   "league": "Playoffs Torneo Clausura 2026",
+   "rows": [
+    {
+     "date": "vie 20/11/2026",
+     "time": "20:00hs",
+     "where": "Visitante",
+     "rival": "Velez",
+     "res": "-:-",
+     "logo": "https://belgrano.com.ar/wp-content/uploads/2026/11/descarga-18.png"
+    }
+   ]
+  }
+ ],
+ "sedes": [
+  {
+   "name": "Peña La Playosa",
+   "area": [
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Filial Despeñaderos",
+   "area": [
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Socio Embajador Valencia",
+   "area": [
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Socio Embajador Polonia",
+   "area": [
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Peña Tucumán",
+   "area": [
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Filial Monte Buey",
+   "area": [
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Socio Embajador Corrientes",
+   "area": [
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Peña La Carlota",
+   "area": [
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Peña Países Bajos",
+   "area": [
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Sede Poeta Lugones",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Sede Tanti – PREDIO DEPORTIVO COLONIA BCO. PROV. DE BS AS",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Sede San Roque – CLUB AMIGOS DE SAN ROQUE",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Sede Mina Clavero – Polideportivo Municipal Luis Alberto Quiroga",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Peña Entre Ríos",
+   "area": [
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Peña Calchín",
+   "area": [
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Socio Embajador México",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Peña de Villa Concepcion del Tio",
+   "area": [
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Yofre",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Villa Giardino",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Villa San Carlos",
+   "area": [
+    "Escuelas Oficiales",
+    "Fútbol Recreativo"
+   ]
+  },
+  {
+   "name": "Chateau",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Peña Salta",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Socio Embajador Formosa",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Socio Embajador Paraguay",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Aeropuerto",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Alta Gracia – Predio El Fulbito",
+   "area": [
+    "Fútbol Recreativo"
+   ]
+  },
+  {
+   "name": "Alta Gracia – Predio El Fulbito",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Bialet Massé",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Embajador Celeste en Suiza",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Peña Montreal",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Saldán",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Armada Argentina",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Peña Andorra",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "San Luis",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Alta Gracia – Predio Los Pinos",
+   "area": [
+    "Fútbol Recreativo"
+   ]
+  },
+  {
+   "name": "Alberdi",
+   "area": [
+    "Fútbol Recreativo"
+   ]
+  },
+  {
+   "name": "Saldán – Predio Social",
+   "area": [
+    "Fútbol Recreativo"
+   ]
+  },
+  {
+   "name": "Inaudi",
+   "area": [
+    "Fútbol Recreativo"
+   ]
+  },
+  {
+   "name": "San Francisco",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Alta Gracia – Predio Los Pinos",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "San Vicente",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Duarte Quirós",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Santa Ana",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Inaudi",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Saldán – Predio Social",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Predio Armando Pérez",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Alto Alberdi",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Alberdi",
+   "area": [
+    "Escuelas Oficiales"
+   ]
+  },
+  {
+   "name": "Matías Sambran",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Piratas de Barcelona",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Nueva Zelanda",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Brasil",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Escandinava",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Angola Celeste",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Pais Vasco – Bilbao –  España",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Alemania",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Tiburón Mugnaini",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Chile",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Italia",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Daniel Lucio Alonso",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Juan Carlos Milonguita Heredia",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Templo Pirata",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Tierra del Fuego",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Pampa Celeste",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Rosario Celeste",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Santiago del Estero",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Patagonia Pirata",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Teté González",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "La Rioja Pirata",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "San Juan",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Cristian Lema",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Comodoro",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Catamarca a lo Belgrano",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Costa Pirata",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Baires Celeste",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Rodrigo Bueno",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Embalse",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Almafuerte",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Los Cóndores",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Jorge Guyón",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Villa General Belgrano",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Pier Miqueas Barrios",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "1905 Punilla Norte",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Cruz del Eje",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Noroeste Pirata Arturo Orgaz",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Piratas de Traslasierras",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Piratas de Ansenuza 110 años CAB",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Isla Verde",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Bell Ville Pirata",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Sudeste Celeste",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Las Varillas",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Piratas del Este",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Villa Pirata",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Guillermo Farré",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Miguel Laciar",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Pasión Celeste",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Luis Fabián Artime Locura y Pasión",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "César Pereyra",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Deheza Celeste",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Anisacate",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Bruno Zapelli",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Punilla Sur",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Filial Tanti Pirata",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Pupo Araya",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Luis E. Albarracín",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Lucas «Chino» Zelarayán",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Franco Vázquez",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Toledo",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Luis Ernesto Sosa",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Omar Jose Beccerrica",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Juan Carlos Olave",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Piratas del Xanaes",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Matias Gigli",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Norberto Beto Fernandez",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Malvinas Argentinas",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Paolo Frangipane",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Gustavo Tano Spallina",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Paravachasca Sur",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Bruno Zapelli",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Punilla Sur",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Pupo Araya",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Luis E. Albarracín",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Lucas «Chino» Zelarayán",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Franco Vázquez",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Toledo",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Luis Ernesto Sosa",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Omar Jose Beccerrica",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Matías Gigli",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Paolo Frangipane",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Gustavo Tano Spallina",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Los Piratas de las Sierras Chicas",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Rio Ceballos",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Pablo Vegetti",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Julio Constantin",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Beto Fernández",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "La Calera",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Estación General Paz",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Cholo Conci",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "26 de Junio",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Pirata Quilino",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Totoral Celeste",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Los Piratas del Norte",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "19 de Marzo",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Río Seco Pirata",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Piratas de Barcelona",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Reino Unido",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Chile",
+   "area": [
+    "Exterior",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "San Juan",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Santiago del Estero",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Cristian Lema",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Rodrigo Bueno",
+   "area": [
+    "Argentina",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Omar Jose Beccerrica",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "26 de Junio",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Totoral Celeste",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "19 de Marzo",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  },
+  {
+   "name": "Río Seco Pirata",
+   "area": [
+    "Córdoba",
+    "Filiales y Peñas"
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "title": "¡Feliz día, Mamá Campeona!",
+   "date": "2026-10-19",
+   "link": "https://belgrano.com.ar/video/feliz-dia-mama-campeona/",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/10/feliz-dia-mama-portada-video-web.jpg"
+  },
+  {
+   "title": "La Temporada. Cap. 12: Academia de Magia",
+   "date": "2026-10-19",
+   "link": "https://belgrano.com.ar/video/la-temporada-cap-12-academia-de-magia/",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/10/temporada-vs-racing-portada-video-web.jpg"
+  },
+  {
+   "title": "Libertadores FEM: Piratas históricas",
+   "date": "2026-10-19",
+   "link": "https://belgrano.com.ar/video/libertadores-fem-piratas-historicas/",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/10/libertadores-fem-portada-video-web.jpg"
+  },
+  {
+   "title": "La Temporada. Cap 11: Déjà vu",
+   "date": "2026-10-19",
+   "link": "https://belgrano.com.ar/video/la-temporada-cap-11-deja-vu/",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/10/temporada-clasico-portada-video-web-1.jpg"
+  },
+  {
+   "title": "Banderazo Clásico: la fiesta siempre fue nuestra",
+   "date": "2026-10-19",
+   "link": "https://belgrano.com.ar/video/banderazo-clasico-la-fiesta-siempre-fue-nuestra/",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/10/banderazo-portada-video-web.jpg"
+  },
+  {
+   "title": "La Temporada. Cap 10: El tiro del final",
+   "date": "2026-10-07",
+   "link": "https://belgrano.com.ar/video/la-temporada-cap-10-el-tiro-del-final/",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/10/55541981294_590f9ed5c7_o-copia.jpg"
+  },
+  {
+   "title": "Inscribite en Belgrano 10K séptima edición",
+   "date": "2026-09-18",
+   "link": "https://belgrano.com.ar/video/inscribite-en-belgrano-10k-septima-edicion/",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/09/54898994359_0f9879ac56_o-copia.jpg"
+  },
+  {
+   "title": "La Temporada. Cap 9: Duelo de próceres",
+   "date": "2026-09-18",
+   "link": "https://belgrano.com.ar/video/la-temporada-cap-9-duelo-de-proceres/",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/09/55528071681_02947d4ab0_o-copia.jpg"
+  },
+  {
+   "title": "Nuevo Estatuto: Belgrano es de sus socios y socias",
+   "date": "2026-09-18",
+   "link": "https://belgrano.com.ar/video/nuevo-estatuto-belgrano-es-de-sus-socios-y-socias/",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/09/55532639185_24dc682218_o-copia.jpg"
+  },
+  {
+   "title": "Alberdi, el primer territorio campeón",
+   "date": "2026-09-18",
+   "link": "https://belgrano.com.ar/video/alberdi-el-primer-territorio-campeon/",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/09/55486059904_09e73f28fc_o-copia.jpg"
+  },
+  {
+   "title": "Lluvia de peluches",
+   "date": "2026-09-18",
+   "link": "https://belgrano.com.ar/video/lluvia-de-peluches/",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/09/55483870177_15960bacdd_o-copia.jpg"
+  },
+  {
+   "title": "La Temporada. Cap 5: Siempre con los nuestros",
+   "date": "2026-09-18",
+   "link": "https://belgrano.com.ar/video/la-temporada-cap-5-siempre-con-los-nuestros/",
+   "img": "https://belgrano.com.ar/wp-content/uploads/2026/09/55468130449_e499619b54_o-copia.jpg"
+  }
+ ]
+}

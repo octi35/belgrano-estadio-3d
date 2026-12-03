@@ -1,0 +1,22 @@
+# dependencias y builds
+node_modules
+dist
+dist-server
+*.tsbuildinfo
+
+# datos locales del servidor (órdenes, emails de prueba)
+server-data
+
+# secretos
+.env
+.env.*
+!.env.example
+
+# herramientas locales
+.playwright-mcp
+.claude/settings.local.json
+docs/replica-3d
+
+# sistema
+.DS_Store
+Thumbs.db
